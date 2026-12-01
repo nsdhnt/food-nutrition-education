@@ -1,9 +1,24 @@
 import styles from "../TakeOrder/takeOrder.module.css";
 import { useState } from "react";
 
+import chara from "../../assets/chara.png";
+import tray from "../../assets/tray.png";
+import serifArrow from "../../assets/serifArrow.png";
+import calciumIcon from "../../assets/calciumIcon.png";
+
+// 食材のアイコン
+import bananaIcon from "../../assets/banana.png";
+import appleIcon from "../../assets/apple.png";
+import orangeIcon from "../../assets/orange.png";
+import yogurtIcon from "../../assets/yogurt.png";
+import milkIcon from "../../assets/milk.png";
+import cheeseIcon from "../../assets/cheese.png";
+import tomatoIcon from "../../assets/tomato.png";
+
 type SelectedFood = {
   id: number;
   name: string;
+  image: string;
   nutrition: {
     calcium: number;
     vitaminC: number;
@@ -19,6 +34,7 @@ function TakeOrder() {
     {
       id: 1, 
       name: "バナナ",
+      image: bananaIcon,
       nutrition: {
         calcium: 0,
         vitaminC: 1
@@ -27,6 +43,7 @@ function TakeOrder() {
     {
       id: 2, 
       name: "りんご",
+      image: appleIcon,
       nutrition: {
         calcium: 0,
         vitaminC: 2
@@ -35,6 +52,7 @@ function TakeOrder() {
     {
       id: 3, 
       name: "みかん",
+      image: orangeIcon,
       nutrition: {
         calcium: 0,
         vitaminC: 5
@@ -43,6 +61,7 @@ function TakeOrder() {
     {
       id: 4, 
       name: "ヨーグルト",
+      image: yogurtIcon,
       nutrition: {
         calcium: 4,
         vitaminC: 0
@@ -51,6 +70,7 @@ function TakeOrder() {
     {
       id: 5, 
       name: "牛乳",
+      image: milkIcon,
       nutrition: {
         calcium: 5,
         vitaminC: 0
@@ -59,6 +79,7 @@ function TakeOrder() {
     {
       id: 6, 
       name: "チーズ",
+      image: cheeseIcon,
       nutrition: {
         calcium: 5,
         vitaminC: 0
@@ -67,11 +88,28 @@ function TakeOrder() {
     {
       id: 7, 
       name: "トマト",
+      image: tomatoIcon,
       nutrition: {
         calcium: 0,
         vitaminC: 3
       }
     },
+    // {
+    //   id: 8, 
+    //   name: "トマト",
+    //   nutrition: {
+    //     calcium: 0,
+    //     vitaminC: 3
+    //   }
+    // },
+    // {
+    //   id: 9, 
+    //   name: "トマト",
+    //   nutrition: {
+    //     calcium: 0,
+    //     vitaminC: 3
+    //   }
+    // },
   ];
   // console.log(foods);
 
@@ -122,59 +160,161 @@ function TakeOrder() {
     }
   }
 
+
+  const [activeTab, setActivetab] = useState<string>("food");
+
+  function changeTab(tabName: string) {
+    setActivetab(tabName);
+    console.log(activeTab);
+    
+  }
+
   
   return (
     <>
-      <div className={styles.top}>
-        <div className={styles.tray}>
-          <p onClick={() => removeFood(selectedFoods[0]?.id)} className={styles.plate}>{selectedFoods[0]?.name ?? "+"}</p>
-          <p onClick={() => removeFood(selectedFoods[1]?.id)} className={styles.plate}>{selectedFoods[1]?.name ?? "+"}</p>
-          <p onClick={() => removeFood(selectedFoods[2]?.id)} className={styles.plate}>{selectedFoods[2]?.name ?? "+"}</p>
-        </div>        
-        <div className={styles.nutrition}>
-          <h2>くまおのちゅうもん</h2>
-          <div className={styles.gaugeBox}>
-            <div className={styles.gaugeLabel}>
-              <p>カルシウム</p>
-              <span>{totalCalcium}</span>
+      <div className={styles.customerArea}>
+        <p className={styles.charaWrap}>
+          <img src={chara} alt="くま" />
+        </p>
+        {/* <p className={styles.haveTray}>
+          <img src={tray} alt="トレー" />
+        </p> */}
+        <div className={styles.serifWrap}>
+          <p className={styles.serifArrow}>
+            <img src={serifArrow} alt="左矢印" />
+          </p>
+          <div className={styles.serifCard}>
+            <div className={styles.profile}>
+              <p className={styles.name}>じがこ</p>
+              <p className={styles.goodFood}><span>とくい</span>さっぱりしたもの</p>
+              <p className={styles.badFood}><span>にがて</span>やさい</p>
             </div>
-            <div className={styles.gauge}>
-              <div className={styles.condition}></div>
-              <div
-                className={styles.gaugeFill}
-                style={{width: `${(totalCalcium / 14) * 100}%`}}>
-              </div>
-            </div>
-          </div>
-          <div className={styles.gaugeBox}>
-            <div className={styles.gaugeLabel}>
-              <p>ビタミンC</p>
-              <span>{totalVitaminC}</span>
-            </div>
-            <div className={styles.gauge}>
-              <div className={styles.condition}></div>
-              <div
-                className={styles.gaugeFill}
-                style={{width: `${(totalVitaminC / 14) * 100}%`}}>
-              </div>
-            </div>
+            <p className={styles.serif}>チーズもばっちりだね！<br></br>はやくたべたいなぁ〜！！</p>
           </div>
         </div>
       </div>
-      <div className={styles.takeOrder}>
-        <button onClick={handleTake}>ていきょうする</button>
-      </div>
-      <div className={styles.foodList}>
-        {foods.map((food) => (
-          <button
-            onClick={() => {
-              // addFood(food);
-              toggleFood(food);
-            }}
-            className={styles.foodCard} 
-            key={food.id}>{food.name}
-          </button>
-        ))}
+      <div className={styles.servingArea}>
+        <div className={styles.showResult}>
+          <div className={styles.nutrition}>
+            
+            <div className={styles.gaugeBox}>
+              <div className={styles.gaugeLabel}>
+                <p className={styles.nutriName}>
+                  <span><img src={calciumIcon} alt="カルシウム" /></span>
+                  カルシウム
+                </p>
+                <p className={`
+                  ${styles.clearLabel} 
+                  ${4 <= totalCalcium && totalCalcium <= 9 ? "" : styles.hidden}
+                  `}>ぴったり！</p>
+              </div>
+              <div className={styles.gauge}>
+                <div
+                  className={styles.gaugeFill}
+                  style={{width: `${(totalCalcium / 14) * 100}%`}}>
+                </div>
+              </div>
+            </div>
+
+            <div className={styles.gaugeBox}>
+              <div className={styles.gaugeLabel}>
+                <p className={styles.nutriName}>
+                  <span><img src={calciumIcon} alt="カルシウム" /></span>
+                  ビタミンC
+                </p>
+                <p className={`
+                  ${styles.clearLabel} 
+                  ${4 <= totalVitaminC && totalVitaminC <= 9 ? "" : styles.hidden}
+                  `}>ぴったり！</p>
+              </div>
+              <div className={styles.gauge}>
+                <div
+                  className={styles.gaugeFill}
+                  style={{width: `${(totalVitaminC / 14) * 100}%`}}>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div className={styles.trayWrap}>
+            <div className={styles.tray}>
+              <p 
+                onClick={() => removeFood(selectedFoods[0]?.id)} 
+                className={`${styles.plate} ${selectedFoods.length >= 1 ? styles.active : ""}`}
+              >
+                {selectedFoods[0] && (
+                  <img src={selectedFoods[0].image} alt="" />
+                )}
+                {selectedFoods[0]?.name ?? "たべものを\nえらんでね"}
+              </p>
+              <p 
+                onClick={() => removeFood(selectedFoods[1]?.id)} 
+                className={`${styles.plate} ${selectedFoods.length >= 2 ? styles.active : ""}`}
+              >
+                {selectedFoods[1] && (
+                  <img src={selectedFoods[1].image} alt="" />
+                )}
+                {selectedFoods[1]?.name ?? "たべものを\nえらんでね"}
+              </p>
+              <p 
+                onClick={() => removeFood(selectedFoods[2]?.id)} 
+                className={`${styles.plate} ${selectedFoods.length >= 3 ? styles.active : ""}`}
+              >
+                {selectedFoods[2] && (
+                  <img src={selectedFoods[2].image} alt="" />
+                )}
+                {selectedFoods[2]?.name ?? "たべものを\nえらんでね"}
+              </p>
+            </div>
+            <div className={styles.complete}>
+              <button 
+                onClick={handleTake}
+                className={selectedFoods.length === 3 ? styles.active : ""}
+              >
+                かんせい！
+              </button>
+            </div>
+          </div>
+        </div>
+        <div className={styles.foodListWrap}>
+          <div className={styles.tab}>
+            <button 
+              onClick={() => changeTab("food")} 
+              className={activeTab === "food" ? styles.active : ""}
+            >
+              しょくひん
+            </button>
+            <button 
+              onClick={() => changeTab("dish")} 
+              className={activeTab === "dish" ? styles.active : ""}
+            >
+              りょうり
+            </button>
+          </div>
+          <div className={styles.foodList}>
+            <div className={styles.content}>
+              {activeTab === "food" &&
+                foods.map((food) => (
+                  <button
+                    onClick={() => {
+                      // addFood(food);
+                      toggleFood(food);
+                    }}
+                    className={styles.foodCard}
+                    key={food.id}
+                    draggable={true}
+                  >
+                    <img src={food.image} alt={food.name} />
+                    <p>{food.name}</p>
+                  </button>
+                ))
+              }
+              {activeTab === "dish" &&
+                ""
+              }
+            </div>
+          </div>
+        </div>
       </div>
     </>
   )
