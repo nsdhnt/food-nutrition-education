@@ -306,6 +306,7 @@ function TakeOrder() {
                   >
                     <img src={food.image} alt={food.name} />
                     <p>{food.name}</p>
+                    <span><img src={calciumIcon} alt="カルシウム" /></span>
                   </button>
                 ))
               }

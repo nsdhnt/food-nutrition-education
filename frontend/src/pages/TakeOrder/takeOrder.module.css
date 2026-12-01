@@ -366,6 +366,19 @@ body {
         p {
           font-size: 14px;
         }
+        span {
+          display: block;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 22px;
+          height: 22px;
+          border-radius: 100px;
+          background-color: #4EA3DC;
+          img {
+            width: 70%;
+          }
+        }
       }
     }
   }
