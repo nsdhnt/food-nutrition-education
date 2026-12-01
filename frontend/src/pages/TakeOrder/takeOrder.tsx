@@ -2,7 +2,7 @@ import styles from "../TakeOrder/takeOrder.module.css";
 import { useState } from "react";
 
 import chara from "../../assets/chara.png";
-import tray from "../../assets/tray.png";
+// import tray from "../../assets/tray.png";
 import serifArrow from "../../assets/serifArrow.png";
 import calciumIcon from "../../assets/calciumIcon.png";
 
