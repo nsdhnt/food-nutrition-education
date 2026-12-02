@@ -1,8 +1,9 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router';
-import Home from './pages/Home/Home';
-import Serving from './pages/Serving/serving';
 import './App.css';
+import Home from './pages/Home/Home';
+import TakeOrder from './pages/takeOrder/takeOrder';
+import Serving from './pages/Serving/serving';
 
 function App() {
   // APIのURL
@@ -24,6 +25,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path='/' element={<Home />} />
+          <Route path='/takeOrder' element={<TakeOrder />} />
           <Route path='/serving' element={<Serving />} />
         </Routes>
       </BrowserRouter>
