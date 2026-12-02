@@ -1,6 +1,7 @@
 import styles from "../Serving/serving.module.css";
 import { useState } from "react";
 
+import guideIcon from "../../assets/guideIcon.svg";
 import chara from "../../assets/chara.png";
 // import tray from "../../assets/tray.png";
 import serifArrow from "../../assets/serifArrow.png";
@@ -169,9 +170,26 @@ function TakeOrder() {
     
   }
 
+  const [showGuide, setShowGuide] = useState<boolean>(true);
+
+  function hideGuide() {
+    setShowGuide(false);
+  }
   
   return (
     <>
+      {showGuide === true && (
+        <div 
+          className={`${styles.guide}`}
+          onClick={hideGuide}
+        >
+          <div>
+            <p><img src={guideIcon} alt="ガイドアイコン" /></p>
+            <p>たべものをえらんで<br></br>トレーまでもっていこう！</p>
+          </div>
+          <p>画面タップでスタート</p>
+        </div>
+      )}
       <div className={styles.customerArea}>
         <p className={styles.charaWrap}>
           <img src={chara} alt="くま" />
