@@ -60,7 +60,7 @@ export default function TakeOrder() {
           </div>
         </div>
         <div className={styles.playBtn}>
-          <Link to="/seving" className={styles.link}>
+          <Link to="/serving" className={styles.link}>
             <button>
                 わたす
                 <span><img src={playBtnArrow} alt="右矢印" /></span>
