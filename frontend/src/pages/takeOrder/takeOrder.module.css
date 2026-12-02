@@ -1,0 +1,185 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+  /* border: solid 1px skyblue; */
+}
+
+.requestArea {
+  display: flex;
+  height: 80%;
+}
+
+.tableArea {
+  height: 20%;
+  background-image: url("../../assets/table.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    top: -20%;
+    left: 10%;
+    width: 100%;
+    height: 100px;
+    background-image: url("../../assets/bigTray.png");
+    background-repeat: no-repeat;
+  }
+}
+
+.requestArea {
+  .charaWrap {
+    /* border: solid 1px tomato; */
+    padding-left: 12%;
+    padding-top: 12%;
+  }
+
+  .orderList {
+    /* border: solid 1px black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 40px;
+    .serifCard {
+      width: 552px;
+      height: 130px;
+      padding: 12px 20px;
+      margin-bottom: 10px;
+      background-color: #fff;
+      border: solid 3px #503131;
+      border-radius: 20px;
+      position: relative;
+
+      .name {
+        font-size: 20px;
+        width: fit-content;
+        background-color: #FFCF9D;
+        border: solid 3px #FAA752;
+        border-radius: 100px;
+        padding: 0 50px;
+      }
+      .serif {
+        font-size: 20px;
+      }
+
+      &::after {
+        content: "";
+        position: absolute;
+        top: 40%;
+        left: -7%;
+        width: 100%;
+        height: 100%;
+        background-image: url("../../assets/serifArrow.png");
+        background-repeat: no-repeat;
+      }
+    }
+
+    .orderMemo {
+      width: 552px;
+      height: 229px;
+      padding: 12px 20px;
+      background-color: #fff;
+      border: solid 3px #503131;
+      border-radius: 20px;
+      h2 {
+        font-size: 24px;
+      }
+      .nutrition {
+        display: flex;
+        row-gap: 20px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 20px 0;
+
+        .gaugeBox {
+          display: flex;
+          gap: 6px;
+          flex-direction: column;
+          width: fit-content;
+          /* border: solid 1px tomato; */
+          .gaugeLabel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .nutriName {
+              display: flex;
+              gap: 4px;
+              align-items: center;
+              span {
+                display: block;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 22px;
+                height: 22px;
+                border-radius: 100px;
+                background-color: #4EA3DC;
+                img {
+                  width: 70%;
+                }
+              }
+            }
+          }
+          .gauge {
+            width: 227px;
+            height: 21px;
+            padding: 2px;
+            background-color: #FFF4E2;
+            border: solid 2px #ECD6B4;
+            border-radius: 20px;
+            /* overflow: hidden; */
+            position: relative;
+            &::after {
+              content: "";
+              position: absolute;
+              top: -6px;
+              left: calc((4 / 14) * 90%);
+              width: calc((5 / 14) * 110%);
+              height: 25px;
+              background-color: rgb(227, 244, 220, 0.6);
+              border: dashed 2px #5fae55;
+              border-radius: 20px;
+              /* opacity: 0.6; */
+            }
+          }
+        }
+      }
+    }
+
+    .playBtn {
+      width: 100%;
+      padding: 30px 0;
+      .link {
+        text-decoration: none;
+      }
+      button {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        font-size: 24px;
+        width: 100%;
+        height: 74px;
+        background-color: #F28C38;
+        border: solid 6px #C6610F;
+        border-radius: 100px;
+        cursor: pointer;
+        span {
+          img {
+            display: block;
+            width: 50%;
+            height: fit-content;
+            padding-top: 4px;
+          }
+        }
+      }
+    }
+  }
+}

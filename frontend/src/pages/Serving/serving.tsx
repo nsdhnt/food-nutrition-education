@@ -1,4 +1,4 @@
-import styles from "../TakeOrder/takeOrder.module.css";
+import styles from "../Serving/serving.module.css";
 import { useState } from "react";
 
 import chara from "../../assets/chara.png";
