@@ -4,6 +4,7 @@ import './App.css';
 import Home from './pages/Home/Home';
 import TakeOrder from './pages/takeOrder/takeOrder';
 import Serving from './pages/Serving/serving';
+import ServingResult from './pages/ServingResult/servingResult';
 
 function App() {
   // APIのURL
@@ -27,6 +28,7 @@ function App() {
           <Route path='/' element={<Home />} />
           <Route path='/takeOrder' element={<TakeOrder />} />
           <Route path='/serving' element={<Serving />} />
+          <Route path='/servingResult' element={<ServingResult />} />
         </Routes>
       </BrowserRouter>
     </>
