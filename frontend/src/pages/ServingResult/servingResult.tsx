@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 import surprisedBear from "../../assets/surprisedBear.png";
 import calciumIcon from "../../assets/calciumIcon.png";
-import playBtnArrow from "../../assets/playBtnArrow.png";
+// import playBtnArrow from "../../assets/playBtnArrow.png";
 
 function ServingResult() {
   return (
