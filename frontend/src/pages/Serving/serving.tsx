@@ -15,6 +15,7 @@ import yogurtIcon from "../../assets/yogurt.png";
 import milkIcon from "../../assets/milk.png";
 import cheeseIcon from "../../assets/cheese.png";
 import tomatoIcon from "../../assets/tomato.png";
+import { useNavigate } from "react-router";
 
 type SelectedFood = {
   id: number;
@@ -27,6 +28,8 @@ type SelectedFood = {
 };
 
 function TakeOrder() {
+  const navigate = useNavigate();
+
   const [selectedFoods, setSelectedFoods] = useState<SelectedFood[]>([]);
   console.log(selectedFoods);
   
@@ -126,12 +129,14 @@ function TakeOrder() {
     0
   );
 
+  // 食材を追加
   function addFood(food: SelectedFood) {
     if (selectedFoods.length < 3 && !selectedFoods.some((item) => item.id === food.id)) {
       setSelectedFoods((prev) => [...prev, food]);
     }
   }
 
+  // 食材を削除
   function removeFood(id: number) {
     setSelectedFoods((prev) => 
       prev.filter((food) => food.id !== id)
@@ -149,16 +154,38 @@ function TakeOrder() {
   }
 
   function handleTake() {
-    if(
-      4 <= totalCalcium && totalCalcium <= 9 
-      && 4 <= totalVitaminC && totalVitaminC <= 9
-    ) {
-      console.log("クリア！");
-    } else if(selectedFoods.length !== 3) {
+    if(selectedFoods.length !== 3) {
       console.log("3つ選んでね!");
-    } else {
-      console.log("失敗！");
     }
+
+    // 選択された食材の栄養値
+    const nutritionTotals = [
+      totalCalcium,
+      totalVitaminC
+    ];
+
+    const clearedNutrition = nutritionTotals.filter(
+      (value) => 4 <= value && value <= 9
+    )
+
+    let rating = 1;
+
+    if(clearedNutrition.length === nutritionTotals.length) {
+      rating = 3;
+    } else if(clearedNutrition.length > 0) {
+      rating = 2;
+    }
+
+    console.log(rating);
+
+    navigate("/servingResult", {
+      state: {
+        selectedFoods: selectedFoods,
+        totalCalcium: totalCalcium,
+        totalVitaminC: totalVitaminC,
+        rating: rating
+      }
+    });
   }
 
 
