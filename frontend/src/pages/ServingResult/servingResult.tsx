@@ -1,21 +1,82 @@
 import styles from "./servingResult.module.css";
 
 import { Link } from "react-router";
+import { useLocation } from "react-router";
 
 import surprisedBear from "../../assets/surprisedBear.png";
 import calciumIcon from "../../assets/calciumIcon.png";
 // import playBtnArrow from "../../assets/playBtnArrow.png";
+import star from "../../assets/star.svg";
+import starEmpty from "../../assets/starEmpty.svg";
+import starBig from "../../assets/starBig.svg";
+import starEmptyBig from "../../assets/starEmptyBig.svg";
+
+type SelectedFood = {
+  id: number;
+  name: string;
+  image: string;
+  nutrition: {
+    calcium: number;
+    vitaminC: number;
+  };
+};
+
 
 function ServingResult() {
+  const location = useLocation();
+
+  const {
+    selectedFoods,
+    totalCalcium,
+    totalVitaminC,
+    rating
+  } = location.state;
+
+  console.log(selectedFoods);
+
+  const stars = [1, 3, 2];
+  
+
   return (
     <>
     <div className={styles.requestArea}>
-      <p className={styles.charaWrap}>
-        <img src={surprisedBear} alt="くま" />
-      </p>
+      <div className={styles.customerWrap}>
+        <p className={styles.charaWrap}>
+          <img src={surprisedBear} alt="くま" />
+        </p>
+        <div className={styles.tray}>
+          {selectedFoods.map((food: SelectedFood) => (
+            <img 
+              key={food.id}
+              src={food.image} 
+              alt={food.name} 
+            />
+          ))}
+        </div>
+      </div>
       <div className={styles.orderList}>
         <div className={styles.evaluation}>
-          <p>よくできました！</p>
+          <div className={styles.stars}>
+            {stars.map((num) => (
+              <img 
+                key={num} 
+                src={num === 3 ? 
+                      num <= rating ? starBig : starEmptyBig : 
+                      num <= rating ? star : starEmpty
+                    } 
+                alt="" 
+              />
+            ))}
+          </div>
+          {rating === 1 && (
+            <p>もういちど...！！</p>
+          )}
+          {rating === 2 && (
+            <p>もうすこし...！！</p>
+          )}
+          {rating === 3 && (
+            <p>よくできました！</p>
+          )}
         </div>
         <div className={styles.serifCard}>
           <p className={styles.name}>じがこ</p>
@@ -40,7 +101,7 @@ function ServingResult() {
               <div className={styles.gauge}>
                 <div
                   className={styles.gaugeFill}
-                  style={{width: `${(14 / 14) * 100}%`}}>
+                  style={{width: `${(totalCalcium / 14) * 100}%`}}>
                 </div>
               </div>
             </div>
@@ -58,7 +119,7 @@ function ServingResult() {
               <div className={styles.gauge}>
                 <div
                   className={styles.gaugeFill}
-                  style={{width: `${(14 / 14) * 100}%`}}>
+                  style={{width: `${(totalVitaminC / 14) * 100}%`}}>
                 </div>
               </div>
             </div>
