@@ -285,6 +285,10 @@ body {
         .hidden {
           display: none;
         }
+        .notClear {
+          background-color: #EC6060;
+          border: solid 1px #792E2E;
+        }
       }
       .gauge {
         width: 283px;
@@ -409,6 +413,9 @@ body {
             width: 70%;
           }
         }
+      }
+      .selected {
+        filter: brightness(0.7);
       }
     }
   }
