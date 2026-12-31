@@ -1,0 +1,70 @@
+.btn{
+  display: flex;
+  justify-content: space-between;
+}
+.choose{
+  display: flex;
+}
+.bearItems{
+  display: flex;
+}
+.home,.setting{
+  border: 1px solid black;
+  width: 72px;
+  height: 72px;
+}
+.bear{
+  border: 1px solid black;
+  width: 428.57px;
+  height: 500px;
+}
+.apple{
+  border: 1px solid black;
+  width: 150.51px;
+  height: 150.51px;
+  transform: rotate(-11.19deg);
+}
+.egg{
+  border: 1px solid black;
+  width: 112px;
+  height: 112px;
+  transform: rotate(8.48);
+}
+.rice{
+  border: 1px solid black;
+  width: 149px;
+  height: 149px;
+}
+.playDisplay{
+  width: 580px;
+  height: 545px;
+  border: 1px solid;
+}
+.play{
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid;
+}
+section{
+  border: 6px solid;
+  border-radius: 16px;
+  color: #FFFFFF;
+  font-family: "Zen Maru Gothic",sans-serif;
+}
+.give,.cooking{
+  width: 264px;
+  height: 264px;
+}
+.give{
+  border-color: #9F4141;
+  background-color: #E95F40;
+}
+.cooking{
+  border-color: #3A5D73;
+  background-color: #66B9ED;
+}
+.illustratedBook{
+  height: 97px;
+  border-color: #2D623B;
+  background-color: #40BA60;
+}
