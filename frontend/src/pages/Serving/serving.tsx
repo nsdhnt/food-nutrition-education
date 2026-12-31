@@ -299,7 +299,7 @@ function TakeOrder() {
                     `}
                     style={{
                       width: `${Math.min((nutrition.total / 14) * 100, 100)}%`, 
-                      color: nutrition.color
+                      backgroundColor: nutrition.color
                     }}>
                   </div>
                 </div>
