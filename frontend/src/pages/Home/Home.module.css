@@ -20,13 +20,17 @@ body{
   background-repeat: no-repeat;
   background-size: cover;
   overflow: hidden;
-  padding: 30px 80px;
 }
 :global(#root) {
   height: 100%;
   box-sizing: border-box;
 }
 
+.pageWrap {
+  width: 100%;
+  height: 100%;
+  padding: 30px 80px;
+}
 .btn{
   display: flex;
   justify-content: space-between;
