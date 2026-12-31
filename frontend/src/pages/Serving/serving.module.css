@@ -322,6 +322,7 @@ body {
           height: 100%;
           background-color: #50a7df;
           border-radius: 20px;
+          transition: 0.3s;
         }
       }
       &:nth-child(2) .gauge .gaugeFill{

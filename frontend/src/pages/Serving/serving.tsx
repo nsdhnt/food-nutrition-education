@@ -248,10 +248,20 @@ function TakeOrder() {
                   <span><img src={calciumIcon} alt="カルシウム" /></span>
                   カルシウム
                 </p>
-                <p className={`
-                  ${styles.clearLabel} 
-                  ${4 <= totalCalcium && totalCalcium <= 9 ? "" : styles.hidden}
-                  `}>ぴったり！</p>
+                {selectedFoods.length > 0 && (
+                  <p className={styles.clearLabel}
+                  >
+                    {totalCalcium < 4 && (
+                      <>すくない</>
+                    )}
+                    {4 <= totalCalcium && totalCalcium <= 9 && (
+                      <>ぴったり！</>
+                    )}
+                    {9 < totalCalcium && (
+                      <>おおい</>
+                    )}
+                  </p>
+                )}
               </div>
               <div className={styles.gauge}>
                 <div
