@@ -139,11 +139,13 @@ function TakeOrder() {
       name: "カルシウム",
       icon: calciumIcon,
       total: totalCalcium,
+      color: "#66B0E2",
     },
     {
       name: "ビタミンC",
       icon: calciumIcon,
       total: totalVitaminC,
+      color: "#F2AD1D",
     },
   ];
 
@@ -204,8 +206,7 @@ function TakeOrder() {
     navigate("/servingResult", {
       state: {
         selectedFoods: selectedFoods,
-        totalCalcium: totalCalcium,
-        totalVitaminC: totalVitaminC,
+        nutritions: nutritions,
         rating: rating
       }
     });
@@ -292,8 +293,14 @@ function TakeOrder() {
                 </div>
                 <div className={styles.gauge}>
                   <div
-                    className={styles.gaugeFill}
-                    style={{width: `${Math.min((nutrition.total / 14) * 100, 100)}%`}}>
+                    className={`
+                      ${styles.gaugeFill}
+                      ${nutrition.total < 4 || 9 < nutrition.total ? styles.notClear : ""}
+                    `}
+                    style={{
+                      width: `${Math.min((nutrition.total / 14) * 100, 100)}%`, 
+                      color: nutrition.color
+                    }}>
                   </div>
                 </div>
               </div>
