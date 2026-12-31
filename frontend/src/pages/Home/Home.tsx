@@ -4,9 +4,10 @@ import Bear from "../../assets/Art/Bear.png";
 import bookIcon from "../../assets/bookIcon.png";
 import homeBtn from "../../assets/homeBtn.png";
 import settingBtn from "../../assets/settingBtn.png";
-import apple from "../../assets/Illust/apple.png";
-import tamagoyaki from "../../assets/Illust/tamagoyaki.png";
-import rice from "../../assets/Illust/rice.png";
+import apple from "../../assets/Illust/apple.svg";
+import tamagoyaki from "../../assets/Illust/tamagoyaki.svg";
+import rice from "../../assets/Illust/rice.svg";
+import counter from "../../assets/counter.png";
 
 function Home() {
   return(
@@ -18,9 +19,9 @@ function Home() {
     <div className={styles.choose}>
       <div className={styles.bearSpace}>
         <div className={styles.bear}><img src={Bear} alt="" /></div>
-        <div className={styles.apple}><img src={apple} alt="" /></div>
+        {/* <div className={styles.apple}><img src={apple} alt="" /></div>
         <div className={styles.egg}><img src={tamagoyaki} alt="" /></div>
-        <div className={styles.rice}><img src={rice} alt="" /></div>
+        <div className={styles.rice}><img src={rice} alt="" /></div> */}
       </div>
       <div className={styles.playDisplay}>
         <div className={styles.logo}>こぐまのキッチン</div>
@@ -43,6 +44,12 @@ function Home() {
           <h2><span><img src={bookIcon} alt="" /></span>ずかん</h2>
         </section>
       </div>
+    </div>
+    <div className={styles.counterWrap}>
+      <img src={counter} className={styles.counter} alt="" />
+      <img src={apple} className={styles.apple} alt="" />
+      <img src={tamagoyaki} className={styles.tamagoyaki} alt="" />
+      <img src={rice} className={styles.rice} alt="" />
     </div>
     </>
   )
