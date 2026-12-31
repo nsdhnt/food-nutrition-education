@@ -27,8 +27,7 @@ function ServingResult() {
 
   const {
     selectedFoods,
-    totalCalcium,
-    totalVitaminC,
+    nutritions,
     rating
   } = location.state;
 
@@ -88,7 +87,44 @@ function ServingResult() {
           <h2>ちゅうもんメモ</h2>
           <div className={styles.nutrition}>
 
-            <div className={styles.gaugeBox}>
+            {nutritions.map((nutrition) => (
+              <div className={styles.gaugeBox}>
+                <div className={styles.gaugeLabel}>
+                  <p className={styles.nutriName}>
+                    <span><img src={calciumIcon} alt={nutrition.name} /></span>
+                    {nutrition.name}
+                  </p>
+                  <p className={`
+                    ${styles.clearLabel} 
+                    ${nutrition.total < 4 || 9 < nutrition.total ? styles.notClear : ""}
+                    `}
+                  >
+                    {nutrition.total < 4 && (
+                      <>すくない</>
+                    )}
+                    {4 <= nutrition.total && nutrition.total <= 9 && (
+                      <>ぴったり！</>
+                    )}
+                    {9 < nutrition.total && (
+                      <>おおい</>
+                    )}
+                  </p>
+                </div>
+                <div className={styles.gauge}>
+                  <div
+                    className={`
+                      ${styles.gaugeFill}
+                      ${nutrition.total < 4 || 9 < nutrition.total ? styles.notClear : ""}
+                    `}
+                    style={{
+                      width: `${(nutrition.total / 14) * 100}%`,
+                      backgroundColor: nutrition.color
+                    }}>
+                  </div>
+                </div>
+              </div>
+            ))}
+            {/* <div className={styles.gaugeBox}>
               <div className={styles.gaugeLabel}>
                 <p className={styles.nutriName}>
                   <span><img src={calciumIcon} alt="カルシウム" /></span>
@@ -122,9 +158,9 @@ function ServingResult() {
                   style={{width: `${(totalVitaminC / 14) * 100}%`}}>
                 </div>
               </div>
-            </div>
+            </div> */}
 
-            <div className={styles.gaugeBox}>
+            {/* <div className={styles.gaugeBox}>
               <div className={styles.gaugeLabel}>
                 <p className={styles.nutriName}>
                   <span><img src={calciumIcon} alt="カルシウム" /></span>
@@ -140,7 +176,7 @@ function ServingResult() {
                   style={{width: `${(14 / 14) * 100}%`}}>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             
           </div>

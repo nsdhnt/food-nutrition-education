@@ -159,6 +159,7 @@ body {
       }
       .nutrition {
         display: flex;
+        column-gap: 40px;
         row-gap: 20px;
         flex-wrap: wrap;
         justify-content: space-between;
@@ -168,6 +169,7 @@ body {
           display: flex;
           gap: 6px;
           flex-direction: column;
+          flex: 5;
           width: fit-content;
           /* border: solid 1px tomato; */
           .gaugeLabel {
@@ -209,10 +211,15 @@ body {
             .hidden {
               display: none;
             }
+            .notClear {
+              background-color: #EC6060;
+              border: solid 1px #792E2E;
+            }
 
           }
           .gauge {
-            width: 227px;
+            /* width: 227px; */
+            width: 100%;
             height: 21px;
             padding: 2px;
             background-color: #FFF4E2;
@@ -237,6 +244,9 @@ body {
               height: 100%;
               background-color: #4EA3DC;
               border-radius: 9999px;
+            }
+            .notClear {
+              background-color: #EC6060;
             }
           }
         }
