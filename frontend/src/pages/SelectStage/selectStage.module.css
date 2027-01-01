@@ -1,0 +1,133 @@
+
+.pageWrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  width: 100vw;
+  height: 100vh;
+  padding: 0 100px;
+}
+
+.stageHeader {
+  display: flex;
+  justify-content: center;
+  gap: 46px;
+  padding: 22px 0;
+
+  .selectArrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 52px;
+    height: 52px;
+    background-color: #fff;
+    border: solid 4px #CFB690;
+    border-radius: 50%;
+    box-shadow: 0 3px 0 #CFB690;
+    cursor: pointer;
+
+    img {
+      padding-left: 4px;
+      transform: scale(80%);
+    }
+
+    &:first-child {
+      img {
+        transform: rotate(180deg) scale(80%);
+      }
+    }
+  }
+  
+  .stageName {
+    font-size: 36px;
+  }
+}
+
+.stageCard {
+  display: flex;
+  gap: 80px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  height: 70%;
+  /* height: 531px; */
+  background-color: #fff;
+  border: solid 1px #CFB690;
+  border-radius: 16px;
+  box-shadow: 0 13px 0 #CFB690;
+}
+
+.stageItemWrap {
+  display: flex;
+  width: 80%;
+  /* border: solid 1px black; */
+
+  .stageItem {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .new {
+      font-size: 24px;
+      text-align: center;
+    }
+
+    button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      width: 125px;
+      height: 125px;
+      background-color: #fff;
+      border: solid 3px #CFB690;
+      border-radius: 50%;
+      box-shadow: 0 7px 0 #CFB690;
+      cursor: pointer;
+
+      img {
+        transform: scale(90%);
+      }
+    }
+
+    .stageNumber {
+      color: #000;
+      font-size: 32px;
+      text-align: center;
+    }
+
+    .stars {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+    }
+  }
+}
+
+.nextBtn {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+
+  width: 367px;
+  height: 67px;
+  background-color: #F28C38;
+  border: solid 6px #C6610F;
+  border-radius: 9999px;
+  cursor: pointer;
+
+  p {
+    color: #fff;
+    font-size: 24px;
+  }
+  
+  img {
+    width: 22px;
+    padding-top: 5px;
+  }
+}
