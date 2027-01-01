@@ -6,10 +6,10 @@ import { useLocation } from "react-router";
 import surprisedBear from "../../assets/surprisedBear.png";
 import calciumIcon from "../../assets/calciumIcon.png";
 // import playBtnArrow from "../../assets/playBtnArrow.png";
-import star from "../../assets/star.svg";
-import starEmpty from "../../assets/starEmpty.svg";
-import starBig from "../../assets/starBig.svg";
-import starEmptyBig from "../../assets/starEmptyBig.svg";
+import star from "../../assets/servingResult/star.svg";
+import starBig from "../../assets/servingResult/starBig.svg";
+import starEmpty from "../../assets/servingResult/starEmpty.svg";
+import starEmptyBig from "../../assets/servingResult/starEmptyBig.svg";
 
 type SelectedFood = {
   id: number;
