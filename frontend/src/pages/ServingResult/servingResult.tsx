@@ -91,7 +91,9 @@ function ServingResult() {
               <div className={styles.gaugeBox}>
                 <div className={styles.gaugeLabel}>
                   <p className={styles.nutriName}>
-                    <span><img src={calciumIcon} alt={nutrition.name} /></span>
+                    <span style={{backgroundColor: nutrition.color}}>
+                      <img src={calciumIcon} alt={nutrition.name} />
+                    </span>
                     {nutrition.name}
                   </p>
                   <p className={`

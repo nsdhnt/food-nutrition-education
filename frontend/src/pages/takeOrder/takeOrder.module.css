@@ -11,16 +11,16 @@ body {
 
 .requestArea {
   display: flex;
-  height: 80%;
+  height: 90%;
 }
 
 .tableArea {
-  height: 20%;
+  height: 10%;
   background-image: url("../../assets/table.png");
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
-  &::after {
+  /* &::after {
     content: "";
     position: absolute;
     top: -20%;
@@ -29,26 +29,58 @@ body {
     height: 100px;
     background-image: url("../../assets/bigTray.png");
     background-repeat: no-repeat;
-  }
+  } */
 }
 
 .requestArea {
-  .charaWrap {
-    /* border: solid 1px tomato; */
-    padding-left: 12%;
-    padding-top: 12%;
-  }
+  .customerWrap {
+    position: relative;
+    width: 44%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
 
+    .charaWrap {
+      /* border: solid 1px tomato; */
+      padding: 0;
+      margin: 0;
+      img {
+        display: block;
+        width: 400px;
+      }
+    }
+  
+    .tray {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 0px;
+      width: 90%;
+      height: 60px;
+      background-image: url("../../assets/bigTray.png");
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center bottom;
+  
+      padding-bottom: 6%;
+    }
+  }  
   .orderList {
     /* border: solid 1px black; */
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     align-items: center;
+    width: 760px;
     padding: 0 40px;
     .serifCard {
-      width: 552px;
-      height: 130px;
+      /* width: 552px; */
+      /* height: 130px; */
+      width: 100%;
       padding: 12px 20px;
       margin-bottom: 10px;
       background-color: #fff;
@@ -81,8 +113,9 @@ body {
     }
 
     .orderMemo {
-      width: 552px;
+      /* width: 552px; */
       height: 229px;
+      width: 100%;
       padding: 12px 20px;
       background-color: #fff;
       border: solid 3px #503131;
@@ -92,6 +125,7 @@ body {
       }
       .nutrition {
         display: flex;
+        column-gap: 40px;
         row-gap: 20px;
         flex-wrap: wrap;
         justify-content: space-between;
@@ -101,7 +135,9 @@ body {
           display: flex;
           gap: 6px;
           flex-direction: column;
-          width: fit-content;
+          /* flex: 5; */
+          /* width: fit-content; */
+          width: calc((100% - 40px) / 2);
           /* border: solid 1px tomato; */
           .gaugeLabel {
             display: flex;
@@ -127,7 +163,8 @@ body {
             }
           }
           .gauge {
-            width: 227px;
+            /* width: 227px; */
+            width: 100%;
             height: 21px;
             padding: 2px;
             background-color: #FFF4E2;
