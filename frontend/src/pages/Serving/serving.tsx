@@ -270,7 +270,9 @@ function TakeOrder() {
               <div className={styles.gaugeBox} key={nutrition.name}>
                 <div className={styles.gaugeLabel}>
                   <p className={styles.nutriName}>
-                    <span><img src={nutrition.icon} alt={nutrition.name} /></span>
+                    <span style={{backgroundColor: nutrition.color}}>
+                      <img src={nutrition.icon} alt={nutrition.name} />
+                    </span>
                     {nutrition.name}
                   </p>
                   {nutrition.total > 0 && (
