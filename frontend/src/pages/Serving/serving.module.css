@@ -285,6 +285,10 @@ body {
         .hidden {
           display: none;
         }
+        .notClear {
+          background-color: #EC6060;
+          border: solid 1px #792E2E;
+        }
       }
       .gauge {
         width: 283px;
@@ -322,10 +326,11 @@ body {
           height: 100%;
           background-color: #50a7df;
           border-radius: 20px;
+          transition: 0.3s;
         }
-      }
-      &:nth-child(2) .gauge .gaugeFill{
-        background-color: orange;
+        .notClear {
+          background-color: #EC6060;
+        }
       }
     }
   }
@@ -408,6 +413,9 @@ body {
             width: 70%;
           }
         }
+      }
+      .selected {
+        filter: brightness(0.7);
       }
     }
   }

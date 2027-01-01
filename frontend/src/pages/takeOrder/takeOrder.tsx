@@ -9,9 +9,13 @@ export default function TakeOrder() {
   return(
     <>
     <div className={styles.requestArea}>
-      <p className={styles.charaWrap}>
-        <img src={surprisedBear} alt="くま" />
-      </p>
+      <div className={styles.customerWrap}>
+        <p className={styles.charaWrap}>
+          <img src={surprisedBear} alt="くま" />
+        </p>
+        <div className={styles.tray}>
+        </div>
+      </div>
       <div className={styles.orderList}>
         <div className={styles.serifCard}>
           <p className={styles.name}>じがこ</p>

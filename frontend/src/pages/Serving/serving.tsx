@@ -15,6 +15,7 @@ import yogurtIcon from "../../assets/yogurt.png";
 import milkIcon from "../../assets/milk.png";
 import cheeseIcon from "../../assets/cheese.png";
 import tomatoIcon from "../../assets/tomato.png";
+import { useNavigate } from "react-router";
 
 type SelectedFood = {
   id: number;
@@ -26,11 +27,23 @@ type SelectedFood = {
   };
 };
 
+type Nutrition = {
+  name: string;
+  icon: string;
+  total: number;
+  color: string;
+};
+
 function TakeOrder() {
+  const navigate = useNavigate();
+
   const [selectedFoods, setSelectedFoods] = useState<SelectedFood[]>([]);
   console.log(selectedFoods);
   
+  // お皿の配列
+  const plates = [0, 1, 2];
 
+  // 食材のデータ
   const foods = [
     {
       id: 1, 
@@ -114,24 +127,43 @@ function TakeOrder() {
   ];
   // console.log(foods);
 
+  
   // カルシウムの栄養値
   const totalCalcium = selectedFoods.reduce(
     (sum, food) => sum + food.nutrition.calcium,
     0
   );
-
+  
   // ビタミンCの栄養値
   const totalVitaminC = selectedFoods.reduce(
     (sum, food) => sum + food.nutrition.vitaminC,
     0
   );
 
+  // 栄養のデータ
+  const nutritions: Array<Nutrition> = [
+    {
+      name: "カルシウム",
+      icon: calciumIcon,
+      total: totalCalcium,
+      color: "#66B0E2",
+    },
+    {
+      name: "ビタミンC",
+      icon: calciumIcon,
+      total: totalVitaminC,
+      color: "#F2AD1D",
+    },
+  ];
+
+  // 食材を追加
   function addFood(food: SelectedFood) {
     if (selectedFoods.length < 3 && !selectedFoods.some((item) => item.id === food.id)) {
       setSelectedFoods((prev) => [...prev, food]);
     }
   }
 
+  // 食材を削除
   function removeFood(id: number) {
     setSelectedFoods((prev) => 
       prev.filter((food) => food.id !== id)
@@ -148,17 +180,43 @@ function TakeOrder() {
     }
   }
 
+
   function handleTake() {
-    if(
-      4 <= totalCalcium && totalCalcium <= 9 
-      && 4 <= totalVitaminC && totalVitaminC <= 9
-    ) {
-      console.log("クリア！");
-    } else if(selectedFoods.length !== 3) {
+    if(selectedFoods.length !== 3) {
       console.log("3つ選んでね!");
-    } else {
-      console.log("失敗！");
+      return;
     }
+
+    // 選択された食材の栄養値
+    // const nutritionTotals = [
+    //   totalCalcium,
+    //   totalVitaminC
+    // ];
+    const nutritionTotals = nutritions.map(
+      (nutrition) => nutrition.total
+    );
+
+    const clearedNutrition = nutritionTotals.filter(
+      (value) => 4 <= value && value <= 9
+    )
+
+    let rating = 1;
+
+    if(clearedNutrition.length === nutritionTotals.length) {
+      rating = 3;
+    } else if(clearedNutrition.length > 0) {
+      rating = 2;
+    }
+
+    console.log(rating);
+
+    navigate("/servingResult", {
+      state: {
+        selectedFoods: selectedFoods,
+        nutritions: nutritions,
+        rating: rating
+      }
+    });
   }
 
 
@@ -215,16 +273,67 @@ function TakeOrder() {
         <div className={styles.showResult}>
           <div className={styles.nutrition}>
             
-            <div className={styles.gaugeBox}>
+            {nutritions.map((nutrition) => (
+              <div className={styles.gaugeBox} key={nutrition.name}>
+                <div className={styles.gaugeLabel}>
+                  <p className={styles.nutriName}>
+                    <span style={{backgroundColor: nutrition.color}}>
+                      <img src={nutrition.icon} alt={nutrition.name} />
+                    </span>
+                    {nutrition.name}
+                  </p>
+                  {nutrition.total > 0 && (
+                    <p className={`
+                      ${styles.clearLabel}
+                      ${nutrition.total < 4 || 9 < nutrition.total ? styles.notClear : ""}
+                      `}
+                    >
+                      {nutrition.total < 4 && (
+                        <>すくない</>
+                      )}
+                      {4 <= nutrition.total && nutrition.total <= 9 && (
+                        <>ぴったり！</>
+                      )}
+                      {9 < nutrition.total && (
+                        <>おおい</>
+                      )}
+                    </p>
+                  )}
+                </div>
+                <div className={styles.gauge}>
+                  <div
+                    className={`
+                      ${styles.gaugeFill}
+                      ${nutrition.total < 4 || 9 < nutrition.total ? styles.notClear : ""}
+                    `}
+                    style={{
+                      width: `${Math.min((nutrition.total / 14) * 100, 100)}%`, 
+                      backgroundColor: nutrition.color
+                    }}>
+                  </div>
+                </div>
+              </div>
+            ))}
+            {/* <div className={styles.gaugeBox}>
               <div className={styles.gaugeLabel}>
                 <p className={styles.nutriName}>
                   <span><img src={calciumIcon} alt="カルシウム" /></span>
                   カルシウム
                 </p>
-                <p className={`
-                  ${styles.clearLabel} 
-                  ${4 <= totalCalcium && totalCalcium <= 9 ? "" : styles.hidden}
-                  `}>ぴったり！</p>
+                {totalCalcium > 0 && (
+                  <p className={styles.clearLabel}
+                  >
+                    {totalCalcium < 4 && (
+                      <>すくない</>
+                    )}
+                    {4 <= totalCalcium && totalCalcium <= 9 && (
+                      <>ぴったり！</>
+                    )}
+                    {9 < totalCalcium && (
+                      <>おおい</>
+                    )}
+                  </p>
+                )}
               </div>
               <div className={styles.gauge}>
                 <div
@@ -251,12 +360,24 @@ function TakeOrder() {
                   style={{width: `${(totalVitaminC / 14) * 100}%`}}>
                 </div>
               </div>
-            </div>
+            </div> */}
 
           </div>
           <div className={styles.trayWrap}>
             <div className={styles.tray}>
-              <p 
+              {plates.map((index) => (
+                <p 
+                  key={index}
+                  onClick={() => removeFood(selectedFoods[index]?.id)} 
+                  className={`${styles.plate} ${selectedFoods.length >= index + 1 ? styles.active : ""}`}
+                >
+                  {selectedFoods[index] && (
+                    <img src={selectedFoods[index].image} alt="" />
+                  )}
+                  {selectedFoods[index]?.name ?? "たべものを\nえらんでね"}
+                </p>
+              ))}
+              {/* <p 
                 onClick={() => removeFood(selectedFoods[0]?.id)} 
                 className={`${styles.plate} ${selectedFoods.length >= 1 ? styles.active : ""}`}
               >
@@ -282,7 +403,7 @@ function TakeOrder() {
                   <img src={selectedFoods[2].image} alt="" />
                 )}
                 {selectedFoods[2]?.name ?? "たべものを\nえらんでね"}
-              </p>
+              </p> */}
             </div>
             <div className={styles.complete}>
               <button 
@@ -318,7 +439,10 @@ function TakeOrder() {
                       // addFood(food);
                       toggleFood(food);
                     }}
-                    className={styles.foodCard}
+                    className={`
+                      ${styles.foodCard} 
+                      ${selectedFoods.some((selectedFood) => selectedFood.id === food.id) ? styles.selected : ""}
+                      `}
                     key={food.id}
                     draggable={true}
                   >
