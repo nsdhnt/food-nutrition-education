@@ -21,6 +21,19 @@ type SelectedFood = {
   };
 };
 
+type Nutrition = {
+  name: string;
+  icon: string;
+  total: number;
+  color: string;
+};
+
+type ResultState = {
+  selectedFoods: SelectedFood[];
+  nutritions: Nutrition[];
+  rating: number;
+};
+
 
 function ServingResult() {
   const location = useLocation();
@@ -29,7 +42,7 @@ function ServingResult() {
     selectedFoods,
     nutritions,
     rating
-  } = location.state;
+  }: ResultState = location.state;
 
   console.log(selectedFoods);
 

@@ -27,6 +27,13 @@ type SelectedFood = {
   };
 };
 
+type Nutrition = {
+  name: string;
+  icon: string;
+  total: number;
+  color: string;
+};
+
 function TakeOrder() {
   const navigate = useNavigate();
 
@@ -134,7 +141,7 @@ function TakeOrder() {
   );
 
   // 栄養のデータ
-  const nutritions = [
+  const nutritions: Array<Nutrition> = [
     {
       name: "カルシウム",
       icon: calciumIcon,
