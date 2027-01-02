@@ -10,3 +10,4 @@ backlog-discord-notify/notify.php
 
 # Build output
 dist/
+.DS_Store
