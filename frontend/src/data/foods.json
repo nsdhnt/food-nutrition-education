@@ -1,0 +1,400 @@
+[
+  {
+    "id": 1,
+    "name": "ごはん",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "食パン",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "うどん",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 3
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "じゃがいも",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 2
+      },
+      {
+        "id": "vitamin",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "さつまいも",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 4
+      },
+      {
+        "id": "vitamin",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "おもち",
+    "nutrients": [
+      {
+        "id": "carbohydrate",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "バター",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 5
+      },
+      {
+        "id": "vitamin",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "アボカド",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "アーモンド",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 4
+      },
+      {
+        "id": "mineral",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "マヨネーズ",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "くるみ",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 5
+      },
+      {
+        "id": "mineral",
+        "point": 3
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "オリーブオイル",
+    "nutrients": [
+      {
+        "id": "fat",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "たまご",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 3
+      },
+      {
+        "id": "fat",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "鶏肉",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "豚肉",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 5
+      },
+      {
+        "id": "vitamin",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "牛肉",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 5
+      },
+      {
+        "id": "mineral",
+        "point": 3
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "さけ",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 5
+      },
+      {
+        "id": "vitamin",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "豆腐",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 2
+      },
+      {
+        "id": "mineral",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "納豆",
+    "nutrients": [
+      {
+        "id": "protein",
+        "point": 4
+      },
+      {
+        "id": "mineral",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "バナナ",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 2
+      },
+      {
+        "id": "carbohydrate",
+        "point": 3
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "りんご",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 1
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "みかん",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 3
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "トマト",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "にんじん",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 5
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "ブロッコリー",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 5
+      },
+      {
+        "id": "mineral",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "いちご",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "ピーマン",
+    "nutrients": [
+      {
+        "id": "vitamin",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "ヨーグルト",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "牛乳",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "チーズ",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 5
+      },
+      {
+        "id": "protein",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "しらす",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 3
+      },
+      {
+        "id": "protein",
+        "point": 4
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "わかめ",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 3
+      },
+      {
+        "id": "vitamin",
+        "point": 2
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "小松菜",
+    "nutrients": [
+      {
+        "id": "mineral",
+        "point": 4
+      },
+      {
+        "id": "vitamin",
+        "point": 3
+      }
+    ]
+  }
+]

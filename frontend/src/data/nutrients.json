@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mineral",
+    "name": "ミネラル",
+    "color": "#66B0E2",
+    "icon": "/nutritionIcon/mineral.png"
+  },
+  {
+    "id": "carbohydrate",
+    "name": "炭水化物",
+    "color": "#F2AD1D",
+    "icon": "/nutritionIcon/carbohydrate.png"
+  },
+  {
+    "id": "fat",
+    "name": "脂質",
+    "color": "#E2577A",
+    "icon": "/nutritionIcon/fat.png"
+  },
+  {
+    "id": "vitamin",
+    "name": "ビタミン",
+    "color": "#5FAE55",
+    "icon": "/nutritionIcon/vitamin.png"
+  },
+  {
+    "id": "protein",
+    "name": "たんぱく質",
+    "color": "#C9955A",
+    "icon": "/nutritionIcon/protein.png"
+  }
+]
