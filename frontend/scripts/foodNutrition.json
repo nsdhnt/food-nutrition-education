@@ -1,0 +1,728 @@
+[
+  {
+    "name": "ごはん",
+    "code": "01088",
+    "nutrition": {
+      "carbohydrate": 37.1,
+      "fat": 0.3,
+      "protein": 2.5,
+      "vitamin": {
+        "vitaminA": 0,
+        "vitaminB1": 0.02,
+        "vitaminB2": 0.01,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 3,
+        "iron": 0.1,
+        "potassium": 29,
+        "magnesium": 7
+      }
+    }
+  },
+  {
+    "name": "食パン",
+    "code": "01026",
+    "nutrition": {
+      "carbohydrate": 46.4,
+      "fat": 4.1,
+      "protein": 8.9,
+      "vitamin": {
+        "vitaminA": null,
+        "vitaminB1": 0.07,
+        "vitaminB2": 0.05,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 22,
+        "iron": 0.5,
+        "potassium": 86,
+        "magnesium": 18
+      }
+    }
+  },
+  {
+    "name": "うどん",
+    "code": "01039",
+    "nutrition": {
+      "carbohydrate": 21.6,
+      "fat": 0.4,
+      "protein": 2.6,
+      "vitamin": {
+        "vitaminA": 0,
+        "vitaminB1": 0.02,
+        "vitaminB2": 0.01,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 6,
+        "iron": 0.2,
+        "potassium": 9,
+        "magnesium": 6
+      }
+    }
+  },
+  {
+    "name": "じゃがいも",
+    "code": "02017",
+    "nutrition": {
+      "carbohydrate": 17.3,
+      "fat": 0.1,
+      "protein": 1.8,
+      "vitamin": {
+        "vitaminA": null,
+        "vitaminB1": 0.09,
+        "vitaminB2": 0.03,
+        "vitaminC": 28,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 4,
+        "iron": 0.4,
+        "potassium": 410,
+        "magnesium": 19
+      }
+    }
+  },
+  {
+    "name": "さつまいも",
+    "code": "02006",
+    "nutrition": {
+      "carbohydrate": 31.9,
+      "fat": 0.2,
+      "protein": 1.2,
+      "vitamin": {
+        "vitaminA": 2,
+        "vitaminB1": 0.11,
+        "vitaminB2": 0.04,
+        "vitaminC": 29,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 36,
+        "iron": 0.6,
+        "potassium": 480,
+        "magnesium": 24
+      }
+    }
+  },
+  {
+    "name": "おもち",
+    "code": "01117",
+    "nutrition": {
+      "carbohydrate": 50.8,
+      "fat": 0.6,
+      "protein": 4,
+      "vitamin": {
+        "vitaminA": 0,
+        "vitaminB1": 0.03,
+        "vitaminB2": 0.01,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 3,
+        "iron": 0.1,
+        "potassium": 32,
+        "magnesium": 6
+      }
+    }
+  },
+  {
+    "name": "バター",
+    "code": "14017",
+    "nutrition": {
+      "carbohydrate": 0.2,
+      "fat": 81,
+      "protein": 0.6,
+      "vitamin": {
+        "vitaminA": 520,
+        "vitaminB1": 0.01,
+        "vitaminB2": 0.03,
+        "vitaminC": 0,
+        "vitaminD": 0.6
+      },
+      "mineral": {
+        "calcium": 15,
+        "iron": 0.1,
+        "potassium": 28,
+        "magnesium": 2
+      }
+    }
+  },
+  {
+    "name": "アボカド",
+    "code": "07006",
+    "nutrition": {
+      "carbohydrate": 7.9,
+      "fat": 17.5,
+      "protein": 2.1,
+      "vitamin": {
+        "vitaminA": 7,
+        "vitaminB1": 0.09,
+        "vitaminB2": 0.2,
+        "vitaminC": 12,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 8,
+        "iron": 0.6,
+        "potassium": 590,
+        "magnesium": 34
+      }
+    }
+  },
+  {
+    "name": "アーモンド",
+    "code": "05040",
+    "nutrition": {
+      "carbohydrate": 20.7,
+      "fat": 54.1,
+      "protein": 20.3,
+      "vitamin": {
+        "vitaminA": 1,
+        "vitaminB1": 0.03,
+        "vitaminB2": 1.04,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 260,
+        "iron": 3.7,
+        "potassium": 740,
+        "magnesium": 310
+      }
+    }
+  },
+  {
+    "name": "マヨネーズ",
+    "code": "17043",
+    "nutrition": {
+      "carbohydrate": 0.6,
+      "fat": 74.7,
+      "protein": 2.5,
+      "vitamin": {
+        "vitaminA": 54,
+        "vitaminB1": 0.03,
+        "vitaminB2": 0.07,
+        "vitaminC": 0,
+        "vitaminD": 0.6
+      },
+      "mineral": {
+        "calcium": 20,
+        "iron": 0.6,
+        "potassium": 21,
+        "magnesium": 3
+      }
+    }
+  },
+  {
+    "name": "くるみ",
+    "code": "05014",
+    "nutrition": {
+      "carbohydrate": 11.7,
+      "fat": 68.8,
+      "protein": 14.6,
+      "vitamin": {
+        "vitaminA": 2,
+        "vitaminB1": 0.26,
+        "vitaminB2": 0.15,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 85,
+        "iron": 2.6,
+        "potassium": 540,
+        "magnesium": 150
+      }
+    }
+  },
+  {
+    "name": "オリーブオイル",
+    "code": "14001",
+    "nutrition": {
+      "carbohydrate": 0,
+      "fat": 100,
+      "protein": 0,
+      "vitamin": {
+        "vitaminA": 15,
+        "vitaminB1": 0,
+        "vitaminB2": 0,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": null,
+        "iron": 0,
+        "potassium": 0,
+        "magnesium": 0
+      }
+    }
+  },
+  {
+    "name": "たまご",
+    "code": "12004",
+    "nutrition": {
+      "carbohydrate": 0.4,
+      "fat": 10.2,
+      "protein": 12.2,
+      "vitamin": {
+        "vitaminA": 210,
+        "vitaminB1": 0.06,
+        "vitaminB2": 0.37,
+        "vitaminC": 0,
+        "vitaminD": 3.8
+      },
+      "mineral": {
+        "calcium": 46,
+        "iron": 1.5,
+        "potassium": 130,
+        "magnesium": 10
+      }
+    }
+  },
+  {
+    "name": "鶏肉",
+    "code": "11220",
+    "nutrition": {
+      "carbohydrate": 0.1,
+      "fat": 1.9,
+      "protein": 23.3,
+      "vitamin": {
+        "vitaminA": 9,
+        "vitaminB1": 0.1,
+        "vitaminB2": 0.11,
+        "vitaminC": 3,
+        "vitaminD": 0.1
+      },
+      "mineral": {
+        "calcium": 4,
+        "iron": 0.3,
+        "potassium": 370,
+        "magnesium": 29
+      }
+    }
+  },
+  {
+    "name": "豚肉",
+    "code": "11127",
+    "nutrition": {
+      "carbohydrate": 0.3,
+      "fat": 5.6,
+      "protein": 22.7,
+      "vitamin": {
+        "vitaminA": 4,
+        "vitaminB1": 0.8,
+        "vitaminB2": 0.18,
+        "vitaminC": 1,
+        "vitaminD": 0.1
+      },
+      "mineral": {
+        "calcium": 5,
+        "iron": 0.7,
+        "potassium": 360,
+        "magnesium": 26
+      }
+    }
+  },
+  {
+    "name": "牛肉",
+    "code": "11077",
+    "nutrition": {
+      "carbohydrate": 0.4,
+      "fat": 4.3,
+      "protein": 21.2,
+      "vitamin": {
+        "vitaminA": 3,
+        "vitaminB1": 0.09,
+        "vitaminB2": 0.21,
+        "vitaminC": 1,
+        "vitaminD": 0.1
+      },
+      "mineral": {
+        "calcium": 4,
+        "iron": 2.6,
+        "potassium": 340,
+        "magnesium": 23
+      }
+    }
+  },
+  {
+    "name": "さけ",
+    "code": "10134",
+    "nutrition": {
+      "carbohydrate": 0.1,
+      "fat": 4.1,
+      "protein": 22.3,
+      "vitamin": {
+        "vitaminA": 11,
+        "vitaminB1": 0.15,
+        "vitaminB2": 0.21,
+        "vitaminC": 1,
+        "vitaminD": 32
+      },
+      "mineral": {
+        "calcium": 14,
+        "iron": 0.5,
+        "potassium": 350,
+        "magnesium": 28
+      }
+    }
+  },
+  {
+    "name": "豆腐",
+    "code": "04032",
+    "nutrition": {
+      "carbohydrate": 1.5,
+      "fat": 4.9,
+      "protein": 7,
+      "vitamin": {
+        "vitaminA": 0,
+        "vitaminB1": 0.09,
+        "vitaminB2": 0.04,
+        "vitaminC": 0,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 93,
+        "iron": 1.5,
+        "potassium": 110,
+        "magnesium": 57
+      }
+    }
+  },
+  {
+    "name": "納豆",
+    "code": "04046",
+    "nutrition": {
+      "carbohydrate": 12.1,
+      "fat": 10,
+      "protein": 16.5,
+      "vitamin": {
+        "vitaminA": null,
+        "vitaminB1": 0.07,
+        "vitaminB2": 0.56,
+        "vitaminC": null,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 90,
+        "iron": 3.3,
+        "potassium": 660,
+        "magnesium": 100
+      }
+    }
+  },
+  {
+    "name": "バナナ",
+    "code": "07107",
+    "nutrition": {
+      "carbohydrate": 22.5,
+      "fat": 0.2,
+      "protein": 1.1,
+      "vitamin": {
+        "vitaminA": 5,
+        "vitaminB1": 0.05,
+        "vitaminB2": 0.04,
+        "vitaminC": 16,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 6,
+        "iron": 0.3,
+        "potassium": 360,
+        "magnesium": 32
+      }
+    }
+  },
+  {
+    "name": "りんご",
+    "code": "07176",
+    "nutrition": {
+      "carbohydrate": 16.2,
+      "fat": 0.3,
+      "protein": 0.2,
+      "vitamin": {
+        "vitaminA": 2,
+        "vitaminB1": 0.02,
+        "vitaminB2": 0.01,
+        "vitaminC": 6,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 4,
+        "iron": 0.1,
+        "potassium": 120,
+        "magnesium": 5
+      }
+    }
+  },
+  {
+    "name": "みかん",
+    "code": "07027",
+    "nutrition": {
+      "carbohydrate": 12,
+      "fat": 0.1,
+      "protein": 0.7,
+      "vitamin": {
+        "vitaminA": 84,
+        "vitaminB1": 0.1,
+        "vitaminB2": 0.03,
+        "vitaminC": 32,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 21,
+        "iron": 0.2,
+        "potassium": 150,
+        "magnesium": 11
+      }
+    }
+  },
+  {
+    "name": "トマト",
+    "code": "06182",
+    "nutrition": {
+      "carbohydrate": 4.7,
+      "fat": 0.1,
+      "protein": 0.7,
+      "vitamin": {
+        "vitaminA": 45,
+        "vitaminB1": 0.05,
+        "vitaminB2": 0.02,
+        "vitaminC": 15,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 7,
+        "iron": 0.2,
+        "potassium": 210,
+        "magnesium": 9
+      }
+    }
+  },
+  {
+    "name": "にんじん",
+    "code": "06214",
+    "nutrition": {
+      "carbohydrate": 8.8,
+      "fat": 0.2,
+      "protein": 0.7,
+      "vitamin": {
+        "vitaminA": 630,
+        "vitaminB1": 0.04,
+        "vitaminB2": 0.03,
+        "vitaminC": 4,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 24,
+        "iron": 0.2,
+        "potassium": 300,
+        "magnesium": 9
+      }
+    }
+  },
+  {
+    "name": "ブロッコリー",
+    "code": "06263",
+    "nutrition": {
+      "carbohydrate": 6.6,
+      "fat": 0.6,
+      "protein": 5.4,
+      "vitamin": {
+        "vitaminA": 75,
+        "vitaminB1": 0.17,
+        "vitaminB2": 0.23,
+        "vitaminC": 140,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 50,
+        "iron": 1.3,
+        "potassium": 460,
+        "magnesium": 29
+      }
+    }
+  },
+  {
+    "name": "いちご",
+    "code": "07012",
+    "nutrition": {
+      "carbohydrate": 8.5,
+      "fat": 0.1,
+      "protein": 0.9,
+      "vitamin": {
+        "vitaminA": 1,
+        "vitaminB1": 0.03,
+        "vitaminB2": 0.02,
+        "vitaminC": 62,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 17,
+        "iron": 0.3,
+        "potassium": 170,
+        "magnesium": 13
+      }
+    }
+  },
+  {
+    "name": "ピーマン",
+    "code": "06245",
+    "nutrition": {
+      "carbohydrate": 5.1,
+      "fat": 0.2,
+      "protein": 0.9,
+      "vitamin": {
+        "vitaminA": 33,
+        "vitaminB1": 0.03,
+        "vitaminB2": 0.03,
+        "vitaminC": 76,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 11,
+        "iron": 0.4,
+        "potassium": 190,
+        "magnesium": 11
+      }
+    }
+  },
+  {
+    "name": "ヨーグルト",
+    "code": "13025",
+    "nutrition": {
+      "carbohydrate": 4.9,
+      "fat": 3,
+      "protein": 3.6,
+      "vitamin": {
+        "vitaminA": 33,
+        "vitaminB1": 0.04,
+        "vitaminB2": 0.14,
+        "vitaminC": 1,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 120,
+        "iron": null,
+        "potassium": 170,
+        "magnesium": 12
+      }
+    }
+  },
+  {
+    "name": "牛乳",
+    "code": "13003",
+    "nutrition": {
+      "carbohydrate": 4.8,
+      "fat": 3.8,
+      "protein": 3.3,
+      "vitamin": {
+        "vitaminA": 38,
+        "vitaminB1": 0.04,
+        "vitaminB2": 0.15,
+        "vitaminC": 1,
+        "vitaminD": 0.3
+      },
+      "mineral": {
+        "calcium": 110,
+        "iron": 0.02,
+        "potassium": 150,
+        "magnesium": 10
+      }
+    }
+  },
+  {
+    "name": "チーズ",
+    "code": "13040",
+    "nutrition": {
+      "carbohydrate": 1.3,
+      "fat": 26,
+      "protein": 22.7,
+      "vitamin": {
+        "vitaminA": 250,
+        "vitaminB1": 0.03,
+        "vitaminB2": 0.38,
+        "vitaminC": 0,
+        "vitaminD": null
+      },
+      "mineral": {
+        "calcium": 630,
+        "iron": 0.3,
+        "potassium": 60,
+        "magnesium": 19
+      }
+    }
+  },
+  {
+    "name": "しらす",
+    "code": "10445",
+    "nutrition": {
+      "carbohydrate": null,
+      "fat": 1.7,
+      "protein": 17.6,
+      "vitamin": {
+        "vitaminA": 140,
+        "vitaminB1": 0.07,
+        "vitaminB2": 0.04,
+        "vitaminC": null,
+        "vitaminD": 4.2
+      },
+      "mineral": {
+        "calcium": 190,
+        "iron": 0.3,
+        "potassium": 120,
+        "magnesium": 48
+      }
+    }
+  },
+  {
+    "name": "わかめ",
+    "code": "09041",
+    "nutrition": {
+      "carbohydrate": 4.9,
+      "fat": 0.3,
+      "protein": 1.6,
+      "vitamin": {
+        "vitaminA": 74,
+        "vitaminB1": 0.05,
+        "vitaminB2": 0.07,
+        "vitaminC": 2,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 100,
+        "iron": 0.4,
+        "potassium": 440,
+        "magnesium": 96
+      }
+    }
+  },
+  {
+    "name": "小松菜",
+    "code": "06086",
+    "nutrition": {
+      "carbohydrate": 2.4,
+      "fat": 0.2,
+      "protein": 1.5,
+      "vitamin": {
+        "vitaminA": 260,
+        "vitaminB1": 0.09,
+        "vitaminB2": 0.13,
+        "vitaminC": 39,
+        "vitaminD": 0
+      },
+      "mineral": {
+        "calcium": 170,
+        "iron": 2.8,
+        "potassium": 500,
+        "magnesium": 12
+      }
+    }
+  }
+]
