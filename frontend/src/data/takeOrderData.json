@@ -1,0 +1,393 @@
+[
+  {
+    "id": 1,
+    "foods": [
+      {
+        "id": 20,
+        "name": "バナナ",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 2
+          },
+          {
+            "id": "carbohydrate",
+            "point": 3
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "りんご",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 1
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "みかん",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 3
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "にんじん",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 5
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "ヨーグルト",
+        "nutrients": [
+          {
+            "id": "mineral",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "name": "牛乳",
+        "nutrients": [
+          {
+            "id": "mineral",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "name": "チーズ",
+        "nutrients": [
+          {
+            "id": "mineral",
+            "point": 5
+          },
+          {
+            "id": "protein",
+            "point": 4
+          }
+        ]
+      }
+    ],
+    "targetNutrients": [
+      {
+        "id": "vitamin",
+        "name": "ビタミン",
+        "color": "#5FAE55",
+        "icon": "/nutritionIcon/vitamin.png"
+      },
+      {
+        "id": "mineral",
+        "name": "ミネラル",
+        "color": "#66B0E2",
+        "icon": "/nutritionIcon/mineral.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "foods": [
+      {
+        "id": 1,
+        "name": "ごはん",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 4
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "食パン",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 5
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "うどん",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 3
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "じゃがいも",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 2
+          },
+          {
+            "id": "vitamin",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "たまご",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 3
+          },
+          {
+            "id": "fat",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "鶏肉",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 5
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "豆腐",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 2
+          },
+          {
+            "id": "mineral",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "納豆",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 4
+          },
+          {
+            "id": "mineral",
+            "point": 4
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "トマト",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 2
+          }
+        ]
+      }
+    ],
+    "targetNutrients": [
+      {
+        "id": "carbohydrate",
+        "name": "炭水化物",
+        "color": "#F2AD1D",
+        "icon": "/nutritionIcon/carbohydrate.png"
+      },
+      {
+        "id": "protein",
+        "name": "たんぱく質",
+        "color": "#C9955A",
+        "icon": "/nutritionIcon/protein.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "foods": [
+      {
+        "id": 1,
+        "name": "ごはん",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 4
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "うどん",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 3
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "さつまいも",
+        "nutrients": [
+          {
+            "id": "carbohydrate",
+            "point": 4
+          },
+          {
+            "id": "vitamin",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "バター",
+        "nutrients": [
+          {
+            "id": "fat",
+            "point": 5
+          },
+          {
+            "id": "vitamin",
+            "point": 4
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "アボカド",
+        "nutrients": [
+          {
+            "id": "fat",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "アーモンド",
+        "nutrients": [
+          {
+            "id": "fat",
+            "point": 4
+          },
+          {
+            "id": "mineral",
+            "point": 5
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "たまご",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 3
+          },
+          {
+            "id": "fat",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "鶏肉",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 5
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "豚肉",
+        "nutrients": [
+          {
+            "id": "protein",
+            "point": 5
+          },
+          {
+            "id": "vitamin",
+            "point": 4
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "バナナ",
+        "nutrients": [
+          {
+            "id": "vitamin",
+            "point": 2
+          },
+          {
+            "id": "carbohydrate",
+            "point": 3
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "ヨーグルト",
+        "nutrients": [
+          {
+            "id": "mineral",
+            "point": 2
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "name": "牛乳",
+        "nutrients": [
+          {
+            "id": "mineral",
+            "point": 2
+          }
+        ]
+      }
+    ],
+    "targetNutrients": [
+      {
+        "id": "carbohydrate",
+        "name": "炭水化物",
+        "color": "#F2AD1D",
+        "icon": "/nutritionIcon/carbohydrate.png"
+      },
+      {
+        "id": "fat",
+        "name": "脂質",
+        "color": "#E2577A",
+        "icon": "/nutritionIcon/fat.png"
+      },
+      {
+        "id": "protein",
+        "name": "たんぱく質",
+        "color": "#C9955A",
+        "icon": "/nutritionIcon/protein.png"
+      }
+    ]
+  }
+]
